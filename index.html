@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sizin İçin Özenle Hazırlandı</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css?v=4">
+</head>
+<body>
+<canvas id="view"></canvas>
+<header><h1 id="msg"></h1><p id="sign">sevgiyle, Kocan</p></header>
+<aside><b>sakayik.js</b><pre id="code"></pre></aside>
+
+<div id="start">
+  <canvas id="party"></canvas>
+  <p class="kicker">MERT TALHA’DAN</p>
+  <h2>Sizin İçin Özenle Hazırlandı</h2>
+  <div class="scene">
+    <div class="box">
+      <i class="side f"></i><i class="side b"></i><i class="side l"></i><i class="side r"></i><i class="base"></i>
+      <div class="lid">
+        <i class="rim f"></i><i class="rim b"></i><i class="rim l"></i><i class="rim r"></i><i class="cap"></i><i class="bow"></i>
+      </div>
+    </div>
+  </div>
+  <p class="ask">Hediyenizi açmak ister misiniz?</p>
+  <div class="choices">
+    <button id="yes" type="button" onclick="window.__openGift && window.__openGift()"><span class="heart" aria-hidden="true">♥</span> Evet, açalım</button>
+    <button id="no" type="button" onclick="window.__refuseGift && window.__refuseGift()">Hayır</button>
+  </div>
+  <article class="card" id="giftCard" onclick="window.__finishGift && window.__finishGift()">
+    <span>❦</span>
+    <h3>Gülüşü Güzel Kadına</h3>
+    <p>Bazı insanları anlatmaya kelimeler az gelir; ben de sözü çiçeklere bıraktım.</p>
+    <p>Açan her şakayık, yüzünüzde küçük bir tebessüm olsun.</p>
+    <em>Kocan</em>
+  </article>
+</div>
+
+<script src="./script.js?v=4"></script>
+</body>
+</html>
